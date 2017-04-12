@@ -1,1 +1,0 @@
-This is the wiki of my project for GSoC 2017. Here you can see and follow what am I doing.
