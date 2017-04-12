@@ -1,0 +1,1 @@
+To demostrate a simple demo of what I'm going to do, I develop a simple RunScript function that returns a value when you give some JS code.
