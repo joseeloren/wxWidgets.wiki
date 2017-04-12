@@ -1,0 +1,17 @@
+To demostrate a simple demo of what I'm going to do, I develop a simple RunScript function that returns a value when you give some JS code.
+
+For now, I will work on GTK platform.
+
+First of all, let's see previous RunScript function (extract of gtk/webview_webkit.cpp):
+
+``` cpp
+void wxWebViewWebKit::RunScript(const wxString& javascript)
+{
+    webkit_web_view_execute_script(m_web_view,
+                                   javascript.mb_str(wxConvUTF8));
+}
+```
+It uses WebKit v1. It's a method that only gives a result on console.log or in an alert. Let's test it. 
+
+
+
