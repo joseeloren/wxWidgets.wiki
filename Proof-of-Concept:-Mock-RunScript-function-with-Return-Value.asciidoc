@@ -29,7 +29,7 @@ say('Hello world');
 
 I did a test on Webkit2 to show it can return a value from a function (I used the code above). The code is here: https://github.com/joseeloren/Proof_of_Concept_WebKit2/blob/master/webkit.cc
 
-image::http://i.imgur.com/undefined.png[webkit2_proof]
+image::http://i.imgur.com/E87lOPF.png[webkit2_proof]
 
 As you can see, it returns a value from a function called. 
 
