@@ -13,5 +13,8 @@ void wxWebViewWebKit::RunScript(const wxString& javascript)
 ```
 It uses WebKit v1. It's a method that only gives a result on console.log or in an alert. Let's test it. 
 
+image::http://imgur.com/a/dEVwx[webkit1_console_log_test]
+
+I did a test on Webkit2 to show it can return a value from a function. 
 
 
