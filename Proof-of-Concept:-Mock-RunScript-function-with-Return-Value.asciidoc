@@ -1,4 +1,4 @@
-To demostrate a simple demo of what I'm going to do, I develop a simple RunScript function that returns a value when you give some JS code.
+To demostrate a simple demo of what I'm going to do, I develop a simple code that returns a value when you give some JS code.
 
 For now, I will work on GTK platform.
 
@@ -11,10 +11,26 @@ void wxWebViewWebKit::RunScript(const wxString& javascript)
                                    javascript.mb_str(wxConvUTF8));
 }
 ```
-It uses WebKit v1. It's a method that only gives a result on console.log or in an alert. Let's test it. 
+It uses WebKit v1. It's a method that only gives a result on console.log or in an alert. Let's test it with webkit sample in wxWidgets. 
 
-image::http://imgur.com/a/dEVwx[webkit1_console_log_test]
+image::http://i.imgur.com/F4b4v5a.png[webkit1_console_log_test]
 
-I did a test on Webkit2 to show it can return a value from a function. 
+If you try this code, on Webkit v1 it doesn't work:
+
+``` javascript
+function say(s) 
+{
+   return s;
+}
+
+say('Hello world');
+
+```
+
+I did a test on Webkit2 to show it can return a value from a function (I used the code above). The code is here: https://github.com/joseeloren/Proof_of_Concept_WebKit2/blob/master/webkit.cc
+
+image::http://i.imgur.com/undefined.png[webkit2_proof]
+
+As you can see, it returns a value from a function called. 
 
 
