@@ -26,12 +26,3 @@ http://docs.wxwidgets.org/trunk/overview_log.html
 You can learn more about wxWidgets logging system here:
 But my mentors told me to do it by events
 So IDK
-Maybe we have to talk about this on the mailling list
-pbfordev@gmail.com (pbfordev@gmail.com)
-If he told you that, you should do that.
-And perhaps supress the wxLogError possibly caused by wxAutomationObject, if you are going to use it
-Sorry, I have to leave now.
-Good bye.
-pbfordev@gmail.com (pbfordev@gmail.com)
-Buy see you soon and thank you
-I will review that with my mentors
