@@ -1,8 +1,5 @@
-Hi, I'm Jose from wxWidgets GSoC.
 I have one question. Why do you think errors events are not good to notify an error on RunScript?
-pbfordev@gmail.com (pbfordev@gmail.com)
-Hi
-what I meant was to report that something went with the script call back to the programmer, not just to the user.
+What I meant was to report that something went with the script call back to the programmer, not just to the user.
 BTW, if you were to use wxAutomationObject approach, be aware that when its Invoke() failes, it calls wxLogError() from inside.
 This can be suppressed, if needed, as usual by using wxLogNull
 I have to check it carefully
