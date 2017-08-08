@@ -5,13 +5,13 @@ This can be suppressed, if needed, as usual by using wxLogNull
 I have to check it carefully
 Because I have so many different ways to do it
 So I don't know what to do
-pbfordev@gmail.com (pbfordev@gmail.com)
+pbfordev:
 * I meant to write "somethign went **wrong**" in the first sentence.
 But how?
 I mean, on wxLogError?
 And if wxLog is not activated?
 Handling errors could be better
-pbfordev@gmail.com (pbfordev@gmail.com)
+pbfordev:
 You can suppress all logging with wxLogNull, see here http://docs.wxwidgets.org/trunk/classwx_log_null.html
 But where log are written?
 pbfordev@gmail.com (pbfordev@gmail.com)
@@ -26,3 +26,5 @@ http://docs.wxwidgets.org/trunk/overview_log.html
 You can learn more about wxWidgets logging system here:
 But my mentors told me to do it by events
 So IDK
+
+ALSO CHECK AUTMATION THING ON MAILING LIST!!!
