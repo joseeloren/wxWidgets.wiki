@@ -1,2 +1,0 @@
-* Can't get a value or innerHTML from WebKit2. On callback function, I always get "an exception was raised in javascript".
-* Check OSX compilation (I had some problems that I had to fix; maybe are bugs?). Need to report them.
