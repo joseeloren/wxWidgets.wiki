@@ -3,8 +3,11 @@
 
 `../configure --with-gtk=3`
 
+***
+> Why we didn't do an asynchronous method?
 
-Then, asking Steve I checked out webview_webkit.cpp and I started to work with webview_webkit2.cpp. I tried so many things and finally, I got it working. I did it asynchronously and synchronously. However, we took synchronous approach because on MSW there isn't a way to do it asynchronously. On OSX, asynchronous is also available but with WKWebView backport. Please see references below.
+Because it exists on GTK, on OSX we have to change backport (we are using a deprecated one, now) to WKWebView and on IE6-7 it doesn't exist at all. See references below.
+
 
 ## References
 ### Asynchronous and synchronous
