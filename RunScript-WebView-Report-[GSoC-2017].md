@@ -11,7 +11,7 @@ Because it exists on GTK, on OSX we have to change backport (we are using a depr
 
 ## References
 ### Asynchronous and synchronous
-Synchronous OSX (deprecated): https://developer.apple.com/documentation/uikit/uiwebview/1617963-stringbyevaluatingjavascriptfrom?language=objc
-Asynchronous OSX: https://developer.apple.com/documentation/webkit/wkwebview/1415017-evaluatejavascript?language=objc
-Asynchronous GTK (also used for synchronous): https://webkitgtk.org/reference/webkit2gtk/stable/WebKitWebView.html#webkit-web-view-run-javascript
-Asynchronous GTK callback:https://webkitgtk.org/reference/webkit2gtk/stable/WebKitWebView.html#webkit-web-view-run-javascript-finish
+* Synchronous OSX (deprecated): https://developer.apple.com/documentation/uikit/uiwebview/1617963-stringbyevaluatingjavascriptfrom?language=objc
+* Asynchronous OSX: https://developer.apple.com/documentation/webkit/wkwebview/1415017-evaluatejavascript?language=objc
+* Asynchronous GTK (also used for synchronous): https://webkitgtk.org/reference/webkit2gtk/stable/WebKitWebView.html#webkit-web-view-run-javascript
+* Asynchronous GTK callback:https://webkitgtk.org/reference/webkit2gtk/stable/WebKitWebView.html#webkit-web-view-run-javascript-finish
