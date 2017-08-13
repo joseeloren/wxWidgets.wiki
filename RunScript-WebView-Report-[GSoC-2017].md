@@ -8,6 +8,10 @@
 
 Because it exists on GTK, on OSX we have to change backport (we are using a deprecated one, now) to WKWebView and on IE6-7 it doesn't exist at all. See references below.
 
+***
+> Has OSX execution limits?
+
+Yes, It has. See https://stackoverflow.com/questions/7388743/stringbyevaluatingjavascriptfromstring-doesnt-always-seem-to-work#answer-7389032 
 
 ## References
 ### Asynchronous and synchronous
